@@ -147,7 +147,6 @@
     renderMembers();
     recalc();
   });
-  $("mname").addEventListener("keydown", function(e){ if(e.key==="Enter"){ $("addMember").click(); } });
 
   $("memberList").addEventListener("click", function(e){
     var id = e.target.getAttribute && e.target.getAttribute("data-del");
